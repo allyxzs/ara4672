@@ -1,0 +1,33 @@
+{
+ "n": 4672,
+ "name": "Rapid Prototyping Chronicler",
+ "function": "rapid prototyping chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#bd93f9",
+ "layout": "rail",
+ "port": 46720,
+ "defaults": [
+  32.0,
+  8.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  24.0,
+  2.4,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (prototype iterations)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M26 88 L50 30 L74 88 M38 66 h24 M74 88 h20 M84 78 v20\" fill=\"none\" stroke=\"#bd93f9\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"24\" r=\"6\" fill=\"#bd93f9\"/></svg>"
+}
