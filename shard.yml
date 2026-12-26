@@ -1,0 +1,10 @@
+name: ara4672
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rapid Prototyping Chronicler — rapid prototyping chronicler with timeline, milestones, notes and retrospective (ARA 4672, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4672:
+    main: src/main.cr
